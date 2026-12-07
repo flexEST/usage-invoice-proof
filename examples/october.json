@@ -1,0 +1,20 @@
+{
+  "start":"2026-10-01", "end":"2026-11-01",
+  "prices":[
+    {"meter":"render","tiers":[{"up_to":10,"cents_per_unit":3},{"up_to":null,"cents_per_unit":2}]},
+    {"meter":"storage","tiers":[{"up_to":null,"cents_per_unit":4}]}
+  ],
+  "events":[
+    {"id":"render-a","account":"studio","meter":"render","occurred":"2026-10-01","units":8},
+    {"id":"render-a","account":"studio","meter":"render","occurred":"2026-10-01","units":8},
+    {"id":"render-b","account":"studio","meter":"render","occurred":"2026-10-31","units":7},
+    {"id":"next-month","account":"studio","meter":"render","occurred":"2026-11-01","units":60},
+    {"id":"store-a","account":"studio","meter":"storage","occurred":"2026-10-16","units":5},
+    {"id":"analytics","account":"seasonal","meter":"analytics","occurred":"2026-10-20","units":7}
+  ],
+  "invoice":[
+    {"account":"studio","meter":"render","units":15,"cents":45},
+    {"account":"seasonal","meter":"analytics","units":7,"cents":35},
+    {"account":"closed","meter":"storage","units":2,"cents":8}
+  ]
+}
